@@ -6,5 +6,6 @@ Tampilan login
 
 Tampilan register
 
+<img width="960" alt="tkwb 2" src="https://user-images.githubusercontent.com/77145607/123591300-5f095e00-d81e-11eb-98df-7aeb9b43d663.PNG">
 
 
